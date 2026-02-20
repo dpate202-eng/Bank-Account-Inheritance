@@ -5,6 +5,9 @@ from checking_account import CheckingAccount
 
 def main():
 
+    print("Welcome to First National Python Bank")
+    print("-------------------------------------")
+
     # Create two savings accounts
     savings1 = SavingsAccount("Diya", 1000, 100,
                               "SAV001", "RT001", 0.05)
